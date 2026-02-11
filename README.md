@@ -1,3 +1,11 @@
+# ! DEPRECATED !
+This code is in the process of migrating into the RHOSO EDPM Ansible repo. Currently it exists on a fork for testing pending preparations for downstream delivery, here: https://github.com/rhos-vaf/edpm-ansible/tree/rhos-vaf/roles/edpm_telemetry_accel_exporters
+
+This repo should be ready to be archived.
+
+# ! DEPRECATED !
+
+
 # NVIDIA DCGM Exporter Ansible Role
 
 This Ansible role installs and configures the NVIDIA DCGM Exporter for GPU monitoring and metrics collection.
